@@ -1,0 +1,6 @@
+{
+  "name": "Eko Drinks Manager",
+  "description": "Complete Nigerian drinks retail and wholesale business management, POS, inventory, and receivables platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
